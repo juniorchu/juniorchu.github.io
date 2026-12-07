@@ -1,4 +1,7 @@
 <meta name="google-site-verification" content="EBP6qLLauTd8gbpA5eny7stVG5DH4sTfdpEDCMhhHLg"/>
+{% if page.layout == 'category' or page.layout == 'tag' %}
+  <meta name="robots" content="noindex, follow">
+{% endif %}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
